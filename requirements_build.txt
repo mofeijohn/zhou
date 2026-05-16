@@ -1,0 +1,6 @@
+PyQt6>=6.11.0
+pandas>=2.3.3
+openpyxl>=3.1.5
+python-calamine>=0.6.2
+xlrd>=2.0.2
+pyinstaller>=6.16.0
